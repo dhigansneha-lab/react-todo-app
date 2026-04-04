@@ -1,30 +1,68 @@
+
 .btns{
     display: flex;
-    width: 100px;
-    justify-content: space-evenly;
-    border-radius: 0%;
-    margin: 10px;
-    gap: 15px;
-    
-    
-    
-    
-}
-.btns>button{
-    border-radius: 10px;
-    padding:  5px 10px;
-    outline: 2px solid black;
-    
-    
+    justify-content: center;
+    margin-top: 20px;
+    color: rgb(255, 196, 0);
+    gap: 10px;
+    width: 100%;
+
 }
 
- .no-todos{
+body{
+    background-color: rgb(255, 119, 0) !important;
+}
+
+input{
+    border: 3px solid rgb(113, 7, 7);
+}
+
+.buttons{
     display: flex;
     justify-content: center;
- }
- *  {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin-top: 20px;
+    color: rgb(255, 196, 0);
+    gap: 10px;
+   padding: 10px 20px;
+   margin-left: -10px;
+   border: 2px solid rgb(113, 7, 7);
+   
+   
+    
+}
 
+button:hover{
+    background-color:rgb(209, 212, 15);
+    color: black;
+}
+
+button:active {
+    background-color: palevioletred;
+    color: white;
+
+
+}
+
+.buttons-container{
+    display: flex;
+    gap:15px;
+    border:none;
+    justify-content: center;
+    margin: 0 10px;
+    
+
+    
+}
+button{
+    padding: 10px 20px;
+    border:2px solid rgb(113, 7, 7);
+    border-radius: 8px;
+    background-color: floralwhite
+    
+    
+    
+}
+p{
+    color: white;
+    font-size: 20px;
 }
